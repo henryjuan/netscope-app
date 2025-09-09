@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_nfc.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_nfc.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_port_scanner.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_port_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_bluetooth.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_bluetooth.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_lan.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_lan.xml"
+    },
+    {
+        "merged": "com.example.netscope.app-debug-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.netscope.app-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_wifi.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_wifi.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_cellular.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_cellular.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_gps.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_gps.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-debug-50:\\drawable_ic_ir.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.netscope.app-main-52:\\drawable\\ic_ir.xml"
+    }
+]
